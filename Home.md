@@ -22,7 +22,7 @@
 
 
 ## 디자인 작업
-https://www.figma.com/file/H4mql1txhJNqPmPEXrrGW2/%EC%A1%B8%EC%9E%91?node-id=0%3A1&t=CjZlz8IvdrCJIuDM-0
+[Figma](https://www.figma.com/file/H4mql1txhJNqPmPEXrrGW2/%EC%A1%B8%EC%9E%91?node-id=0%3A1&t=CjZlz8IvdrCJIuDM-0)
 
 
 ## 시스템
