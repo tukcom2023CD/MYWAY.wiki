@@ -24,6 +24,9 @@
 ### 종합설계 수행보고서 version3
 [S1-3(팀장 최정훈, 팀원 권순호, 박현준, 염종협.pdf](https://github.com/tukcom2023CD/MYWAY/files/11776339/S1-3.pdf)
 
+### 종합설계 졸업 논문
+[졸업논문S1-3(최정훈, 권순호, 박현준, 염종협).pdf](https://github.com/tukcom2023CD/MYWAY/files/12388300/S1-3.pdf)
+
 
 ## 디자인 작업
 [Figma](https://www.figma.com/file/H4mql1txhJNqPmPEXrrGW2/%EC%A1%B8%EC%9E%91?node-id=0%3A1&t=CjZlz8IvdrCJIuDM-0)
