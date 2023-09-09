@@ -15,7 +15,7 @@
 [2023학년도 융합·연계형 캡스톤디자인 모집 안내문(최종) (2).pdf](https://github.com/tukcom2023CD/MYWAY/files/10860888/2023.2.pdf)
 
 ### 종합설계 제안서 2차
-[S1-3 2차 설계 제안서 수정.pptx.pdf](https://github.com/tukcom2023CD/MYWAY/files/11123338/S1-3.2.pptx.)
+[S1-3 2차 설계 제안서 수정.pdf](https://github.com/tukcom2023CD/MYWAY/files/11123338/S1-3.2.pptx.pdf)
 .pdf)
 
 ### 종합설계 수행보고서 version1
