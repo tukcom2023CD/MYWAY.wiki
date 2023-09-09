@@ -16,7 +16,6 @@
 
 ### 종합설계 제안서 2차
 [S1-3 2차 설계 제안서 수정.pdf](https://github.com/tukcom2023CD/MYWAY/files/11123338/S1-3.2.pptx.pdf)
-.pdf)
 
 ### 종합설계 수행보고서 version1
 [S1-3 종합설계 수행보고서.pdf](https://github.com/tukcom2023CD/MYWAY/files/10860891/S1-3.pdf)
